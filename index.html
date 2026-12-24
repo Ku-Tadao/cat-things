@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" data-type="software">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a211e" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Cat Things" />
+    <meta name="site-kind" content="gaming" />
+    <meta name="page-type" content="software" />
+    <meta
+      name="description"
+      content="Pick a coat, name your cat and spend a day chasing moths, napping and making friends on Bramble Lane."
+    />
+    <title>Cat Things</title>
+    <link rel="icon" href="./pip.svg" />
+    <link rel="apple-touch-icon" href="./icon-192.png" />
+    <link rel="manifest" href="./app.webmanifest" />
+    <style>body{background:#0a211e;margin:0}.loading{text-align:center;color:#ffe6b4;background:radial-gradient(circle at 50% 42%,#24574d,#0a211e 62%);place-content:center;justify-items:center;gap:18px;margin:0;padding:24px;font:800 16px/1.4 Nunito,system-ui,sans-serif;display:grid;position:fixed;inset:0}.loading svg{width:132px;overflow:visible}.loading .body{transform-origin:50% 100%;animation:1.7s ease-in-out infinite alternate breathe}.loading .z{opacity:0;animation:3s linear infinite snooze}.loading .z+.z{animation-delay:1.5s}@keyframes breathe{to{transform:scale(1.02,1.07)}}@keyframes snooze{30%{opacity:1}to{opacity:0;transform:translate(9px,-22px)}}@media (prefers-reduced-motion:reduce){.loading *{animation:none!important}}</style>
+    <script type="module" crossorigin src="./assets/index-B5aXELXd.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-KCeAenWK.css">
+  </head>
+  <body>
+    <div id="garden" aria-hidden="true"><canvas id="view"></canvas></div>
+    <canvas id="game" aria-label="Cat Things 3D game"></canvas>
+    <main id="ui">
+      <p class="loading" role="status">
+        <svg viewBox="0 0 120 70" aria-hidden="true">
+          <ellipse cx="60" cy="64" rx="56" ry="6" fill="#04141266" />
+          <g class="body">
+            <path fill="#f0a24c" d="M8 62Q4 30 38 22Q66 14 92 26Q116 38 112 62Z" />
+            <path fill="none" stroke="#c9742a" stroke-width="5" stroke-linecap="round" d="M52 20q4 8 1 15M68 19q4 8 1 15M84 24q3 7 0 13" />
+          </g>
+          <path fill="#f0a24c" d="M10 48 11 27 23 36Q31 33 39 36L50 27 52 48Q50 63 31 63T10 48Z" />
+          <path fill="#fff1d6" d="M31 47Q42 47 42 55T31 63T20 55T31 47Z" />
+          <path fill="none" stroke="#3a2110" stroke-width="2.2" stroke-linecap="round" d="M17 46q4 4 8 0M37 46q4 4 8 0M28 55q1.5 2 3 0q1.5 2 3 0" />
+          <path fill="none" stroke="#e08a35" stroke-width="9" stroke-linecap="round" d="M108 58Q86 68 58 60" />
+          <path class="z" fill="none" stroke="#ffe6b4" stroke-width="2.6" stroke-linejoin="round" d="M56 16h7l-7 8h7" />
+          <path class="z" fill="none" stroke="#ffe6b4" stroke-width="2.6" stroke-linejoin="round" d="M60 12h9l-9 10h9" />
+        </svg>
+        Waking up the cats…
+      </p>
+    </main>
+  </body>
+</html>

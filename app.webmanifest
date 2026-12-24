@@ -1,0 +1,15 @@
+{
+  "name": "Cat Things",
+  "short_name": "Cat Things",
+  "description": "A cat's day in Whisker Bay",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#0a211e",
+  "theme_color": "#0a211e",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

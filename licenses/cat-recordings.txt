@@ -1,0 +1,67 @@
+Cat Things • animal recordings
+
+All currently playable calls come from CC0 or public-domain recordings.
+Edits include trims, fades, mono conversion, filtering and MP3 encoding.
+Signature meows retain their original pitch. Other calls use individual pitch, pace and tone settings.
+The source cuts are listed in art/audio/prepare.ps1.
+
+Joseph SARDIN • BigSoundBank • CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+meow7 — https://bigsoundbank.com/meow-cat-3-s1891.html
+meow4 — https://bigsoundbank.com/meow-cat-5-s1893.html
+butter1, mew2 — https://bigsoundbank.com/meow-cat-6-s1894.html
+meow8 — https://bigsoundbank.com/meow-cat-7-s1895.html
+meow1 — https://bigsoundbank.com/meow-cat-10-s1898.html
+trill4 — https://bigsoundbank.com/meow-cat-11-s1899.html
+meow3, mist1, mist2 — https://bigsoundbank.com/meow-cat-13-s1901.html
+cedar1, meow5, mew5 — https://bigsoundbank.com/meow-cat-14-s1902.html
+mew3 — https://bigsoundbank.com/mewing-kitten-2-months-s0372.html
+meow9, meow10, mew4 — https://bigsoundbank.com/mewing-kitten-3-weeks-s0390.html
+mew1 — https://bigsoundbank.com/little-meow-of-a-cat-s0494.html
+meow2, meow6 — https://bigsoundbank.com/meow-s0903.html
+purr2 — https://bigsoundbank.com/cat-purr-s0436.html
+
+MBPL • Cat trill 5 • CC0 1.0 • trill1
+https://freesound.org/people/MBPL/sounds/668824/
+jsbarrett • Cat trilling • CC0 1.0 • trill2 and trill3
+https://freesound.org/people/jsbarrett/sounds/200336/
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Hiss (hiss.mp3)
+Zabuhailo, “Cat hissing”, CC0 1.0
+https://commons.wikimedia.org/wiki/File:Cat_hissing_-_Zabuhailo.wav
+https://creativecommons.org/publicdomain/zero/1.0/
+Trimmed, high-pass filtered, gain adjusted, faded and converted to mono MP3.
+
+Purr (purr.mp3)
+Adam Cuerden, edited by X!, “Whiskers' purr edit”, public domain
+https://commons.wikimedia.org/wiki/File:Whiskers%27_purr_edit.ogg
+High-pass filtered, gain adjusted, faded and converted to mono MP3.
+
+The archived attention.ogg by Tobias Puderer (2012) in the source tree is not
+loaded or distributed with the game. It was used in earlier builds.
+https://commons.wikimedia.org/wiki/File:Felis_silvestris_catus_meows.ogg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Additional meows • Freesound • CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Gravel — cabled_mess — https://freesound.org/people/cabled_mess/sounds/338819/
+Velvet — ghostlung — https://freesound.org/people/ghostlung/sounds/381783/
+Piper — peridactyloptrix — https://freesound.org/people/peridactyloptrix/sounds/214759/
+Dew — ZJ-Davis — https://freesound.org/people/ZJ-Davis/sounds/618900/
+Silk — ken788 — https://freesound.org/people/ken788/sounds/386737/
+Acorn — TRNGLE — https://freesound.org/people/TRNGLE/sounds/362652/
+Toffee — moxobna — https://freesound.org/people/moxobna/sounds/97892/
+Brook — skymary — https://freesound.org/people/skymary/sounds/412017/
+Brass — nekoninja — https://freesound.org/people/nekoninja/sounds/512058/
+Lemon — mshahen — https://freesound.org/people/mshahen/sounds/652490/
+Pippin — felipeborges — https://freesound.org/people/felipeborges/sounds/559362/
+Fizz — templeofhades — https://freesound.org/people/templeofhades/sounds/95516/
+Reed — XiscoVar — https://freesound.org/people/XiscoVar/sounds/474983/
+Mochi — ShoelessJess — https://freesound.org/people/ShoelessJess/sounds/612776/
+Pip — dreamstobecome — https://freesound.org/people/dreamstobecome/sounds/451250/
+Miso — Jofae — https://freesound.org/people/Jofae/sounds/362953/
+Bean — steffcaffrey — https://freesound.org/people/steffcaffrey/sounds/262313/
+Echo — Richard1052 — https://freesound.org/people/Richard1052/sounds/585766/
+Sora — qubodup — https://freesound.org/people/qubodup/sounds/813113/
+Pearl — PolterKaist — https://freesound.org/people/PolterKaist/sounds/795848/

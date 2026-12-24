@@ -1,0 +1,23 @@
+Cat Things • Whisker Bay soundscapes and original music, 2026
+
+All ten recordings below, the composition Window Seat and their synthesis
+source art/audio/score.mjs are dedicated to the public domain under CC0 1.0
+Universal. To the extent possible under law, the contributors waive all
+copyright and related or neighbouring rights in these works. No attribution
+is required. The works are offered without warranty.
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+soundscape/window-seat.mp3
+soundscape/lane.mp3
+soundscape/shrine.mp3
+soundscape/grove.mp3
+soundscape/farm.mp3
+soundscape/market.mp3
+soundscape/lake.mp3
+soundscape/fair.mp3
+soundscape/strand.mp3
+soundscape/pier.mp3
+
+Generated from an original score, oscillators and shaped noise. No external
+samples or sound libraries were used. The existing recorded cat sounds in
+audio/ have separate terms listed in cat-recordings.txt.
